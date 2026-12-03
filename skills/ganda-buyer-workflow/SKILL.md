@@ -33,6 +33,7 @@ description: Ganda Korea의 바이어 문의를 이어받아 부품 조사, 견�
 
 - 부품·VIN·모비스 조사: [parts-lookup.md](references/parts-lookup.md)
 - 영문 답장·번역·발송·반품 문의: [messages.md](references/messages.md)
+- 배송 예약금이 있는 주문의 추가 예상 배송비·환율 적용·준비 전 동의 안내: [shipping-consent-email.md](references/shipping-consent-email.md)
 - 원가·수수료·목표이익·포장·EMS/FedEx: [pricing-shipping.md](references/pricing-shipping.md)
 - 메일·WhatsApp 검토, Shopify 주문, 메모·MD·인수인계: [records-orders.md](references/records-orders.md)
 - 기존 전문 스킬 위치와 사진·등록 등 별도 업무: [existing-skills.md](references/existing-skills.md)

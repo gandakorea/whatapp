@@ -8,6 +8,7 @@
 
 - [부품·VIN·현대모비스](skills/ganda-buyer-workflow/references/parts-lookup.md)
 - [메시지 작성·승인·발송](skills/ganda-buyer-workflow/references/messages.md)
+- [배송비·환율 적용·진행 동의 이메일](skills/ganda-buyer-workflow/references/shipping-consent-email.md)
 - [가격·수수료·포장·배송](skills/ganda-buyer-workflow/references/pricing-shipping.md)
 - [기록·주문·메모·인수인계](skills/ganda-buyer-workflow/references/records-orders.md)
 - [기존 전문 스킬 안내](skills/ganda-buyer-workflow/references/existing-skills.md)
